@@ -11,7 +11,7 @@
 	"version": "v1.0.0",
 	"developer": "Jai",
 	"description": "Makes icons change color in an RGB cycle.",
-	"repository": "https://github.com/JaiRB19/Trail-144hz-Effect",
+	"repository": "https://github.com/JaiRB19/rgbiconsmod",
 	"changelog": "changelog.md",
 	"about": "about.md",
 	"tags": ["gameplay", "customization"],
