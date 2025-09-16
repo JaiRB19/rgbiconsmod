@@ -1,0 +1,95 @@
+{
+	"geode": "4.8.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "jai.rgbicons",
+	"name": "RGB Icons",
+	"version": "v1.0.0",
+	"developer": "Jai",
+	"description": "Makes icons change color in an RGB cycle.",
+	"repository": "https://github.com/JaiRB19/Trail-144hz-Effect",
+	"changelog": "changelog.md",
+	"about": "about.md",
+	"tags": ["gameplay", "customization"],
+    "resources": {
+        "files": [
+            "resources/logo.png"
+        ]
+    },
+
+	"settings": {
+		"speed": {
+		"name": "Cycle Speed",
+		"description": "Controls how fast the RGB colors change.",
+		"type": "int",
+		"default": 1,
+		"min": 0,
+		"max": 10
+		},
+		"color-mode": {
+			"name": "Color Mode",
+			"description": "Select whether RGB affects the primary, secondary, or both colors.",
+			"type": "string",
+			"default": "primary",
+			"one-of": ["primary", "secondary", "both"]
+			},
+			"cube-rgb": {
+			"name": "Cube RGB",
+			"description": "Apply RGB effect to the cube mode.",
+			"type": "bool",
+			"default": true
+			},
+			"ship-rgb": {
+			"name": "Ship RGB",
+			"description": "Apply RGB effect to the ship mode.",
+			"type": "bool",
+			"default": true
+			},
+			"ball-rgb": {
+			"name": "Ball RGB",
+			"description": "Apply RGB effect to the ball mode.",
+			"type": "bool",
+			"default": true
+			},
+			"ufo-rgb": {
+			"name": "UFO RGB",
+			"description": "Apply RGB effect to the UFO mode.",
+			"type": "bool",
+			"default": true
+			},
+			"wave-rgb": {
+			"name": "Wave RGB",
+			"description": "Apply RGB effect to the wave mode.",
+			"type": "bool",
+			"default": true
+			},
+			"robot-rgb": {
+			"name": "Robot RGB",
+			"description": "Apply RGB effect to the robot mode.",
+			"type": "bool",
+			"default": true
+			},
+			"spider-rgb": {
+			"name": "Spider RGB",
+			"description": "Apply RGB effect to the spider mode.",
+			"type": "bool",
+			"default": true
+			},
+			"swing-rgb": {
+			"name": "Swing RGB",
+			"description": "Apply RGB effect to the swing mode.",
+			"type": "bool",
+			"default": true
+			},
+			"jetpack-rgb": {
+			"name": "Jetpack RGB",
+			"description": "Apply RGB effect to the jetpack mode.",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
